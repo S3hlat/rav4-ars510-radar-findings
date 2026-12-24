@@ -6,7 +6,7 @@ Working notes, measurements and drafts produced while cross-referencing
 and [`kaikozlov/toyota-diagnostics`](https://github.com/kaikozlov/toyota-diagnostics) against a
 2025 RAV4 (TSS2, radar firmware `8821F0R03100`, radar CAN filter, sunnypilot + sunnypilot/opendbc#563).
 
-Filed upstream: [ars510-radar#274](https://github.com/ds-sebastian/ars510-radar/issues/274) — Techstream-derived
+Filed upstream: [ars510-radar#274](https://github.com/ds-sebastian/ars510-radar/issues/274) (Techstream-derived DID names), [#275](https://github.com/ds-sebastian/ars510-radar/issues/275) (the PCS alarm), and a correction comment on
 names for the radar's answering DIDs. Also relevant:
 [#273](https://github.com/ds-sebastian/ars510-radar/issues/273) (log-data offer).
 
