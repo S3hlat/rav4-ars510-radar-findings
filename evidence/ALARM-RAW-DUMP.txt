@@ -1,13 +1,6 @@
-########## RAW DUMP 1: 0x100 payload census, segment 000000ec--2ca918d483--19 ##########
-# produced by ./work/deepdive_alarm.py (verified output)
-#   00000000000000  x586
-#   02000000000000  x16
-# total 0x100 frames in segment: 602   (60 s at 10 Hz)
-# alarm onset abs logMonoTime = 1187.337 s ; clear = 1188.897 s ; duration 1.560 s (16 frames)
-# NOTE: no FF FF power-up frame present in this segment.
 
 ########## RAW DUMP 2: segment 000000ec--19, t in seconds relative to alarm onset (abs logMonoTime 1187.337) ##########
-### frame counts captured: can=901 carState=700 radarState=140 sdState/carControl=1400
+### frame counts captured: can=901 carState=700 radarState=140 selfdriveState=700 carControl=700
 
 --- bus1 0x100 and bus0 PCS-relevant frames: every VALUE CHANGE ---
   t=  -2.990 bus0  0x320 = 0001ffc4d00000bf
@@ -285,7 +278,7 @@
   t=  +3.750 bus0  0x226 = 403e900020000000
   t=  +3.780 bus0  0x226 = 403f900020000000
 
---- carState (deduped on value tuple) ---
+--- carState (consecutive changes) ---
   t=  -2.998 vEgo=  7.88 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.988 vEgo=  7.86 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.978 vEgo=  7.85 m/s  brakePressed=False  cruiseEnabled=True
@@ -309,6 +302,8 @@
   t=  -2.768 vEgo=  7.56 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.758 vEgo=  7.55 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.719 vEgo=  7.54 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.589 vEgo=  7.55 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.528 vEgo=  7.54 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.508 vEgo=  7.53 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.478 vEgo=  7.52 m/s  brakePressed=False  cruiseEnabled=True
   t=  -2.458 vEgo=  7.51 m/s  brakePressed=False  cruiseEnabled=True
@@ -454,6 +449,12 @@
   t=  -0.678 vEgo=  5.12 m/s  brakePressed=False  cruiseEnabled=True
   t=  -0.659 vEgo=  5.11 m/s  brakePressed=False  cruiseEnabled=True
   t=  -0.626 vEgo=  5.10 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.568 vEgo=  5.11 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.499 vEgo=  5.10 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.489 vEgo=  5.11 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.429 vEgo=  5.10 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.419 vEgo=  5.11 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.288 vEgo=  5.10 m/s  brakePressed=False  cruiseEnabled=True
   t=  -0.179 vEgo=  5.09 m/s  brakePressed=False  cruiseEnabled=True
   t=  -0.108 vEgo=  5.08 m/s  brakePressed=False  cruiseEnabled=True
   t=  -0.098 vEgo=  5.07 m/s  brakePressed=False  cruiseEnabled=True
@@ -736,15 +737,33 @@
   t=  +2.761 vEgo= -0.04 m/s  brakePressed=True  cruiseEnabled=False
   t=  +2.771 vEgo= -0.05 m/s  brakePressed=True  cruiseEnabled=False
   t=  +2.791 vEgo= -0.06 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.873 vEgo= -0.05 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.892 vEgo= -0.04 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.922 vEgo= -0.03 m/s  brakePressed=True  cruiseEnabled=False
   t=  +2.941 vEgo= -0.02 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.972 vEgo= -0.01 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +3.011 vEgo= -0.00 m/s  brakePressed=True  cruiseEnabled=False
 
---- selfdriveState / carControl (deduped) ---
-  t=  -2.995 (True, True, 'overriding')
-  t=  -2.994 (None, None, 'longActive=True latActive=True')
-  t=  -2.953 (None, None, 'longActive=False latActive=True')
-  t=  -2.566 (True, True, 'enabled')
-  t=  -0.024 (False, False, 'disabled')
-  t=  +2.525 (None, None, 'longActive=False latActive=False')
+--- selfdriveState (consecutive changes) ---
+  t=  -2.995 enabled=True active=True state=overriding
+  t=  -2.566 enabled=True active=True state=enabled
+  t=  -2.035 enabled=True active=True state=overriding
+  t=  -1.646 enabled=True active=True state=enabled
+  t=  -1.126 enabled=True active=True state=overriding
+  t=  -0.896 enabled=True active=True state=enabled
+  t=  -0.865 enabled=True active=True state=overriding
+  t=  -0.546 enabled=True active=True state=enabled
+  t=  -0.226 enabled=True active=True state=overriding
+  t=  -0.024 enabled=False active=False state=disabled
+
+--- carControl (consecutive changes) ---
+  t=  -2.994 longActive=True latActive=True
+  t=  -2.953 longActive=False latActive=True
+  t=  -2.672 longActive=True latActive=True
+  t=  -0.864 longActive=False latActive=True
+  t=  -0.545 longActive=True latActive=True
+  t=  -0.022 longActive=False latActive=True
+  t=  +2.525 longActive=False latActive=False
 
 --- radarState leadOne (every 4th sample) ---
   t=  -2.979 present=True dRel=  19.90 vRel=  -3.88 vLeadK=   3.87 radar=True trackId=22
@@ -782,5 +801,3 @@
   t=  +3.421 present=True dRel=   2.83 vRel=   0.00 vLeadK=   0.00 radar=True trackId=22
   t=  +3.621 present=True dRel=   2.83 vRel=   0.00 vLeadK=   0.01 radar=True trackId=22
   t=  +3.821 present=True dRel=   2.80 vRel=   0.00 vLeadK=   0.01 radar=True trackId=22
-
---- 0x100 payload census for the whole segment (from deepdive_alarm.py above) ---
