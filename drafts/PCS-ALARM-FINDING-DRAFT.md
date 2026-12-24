@@ -1,8 +1,8 @@
 # Research finding draft — 10th recorded PCS alarm, on a filtered line with openpilot engaged
 
-**Status: DRAFT — nothing posted.** Target: `ds-sebastian/ars510-radar` → *Research finding or idea*
-(`.github/ISSUE_TEMPLATE/research_finding.yml`). Field names below match the template so it can be pasted
-straight in. Owner to approve before filing.
+**Filed:** posted as [ars510-radar#275](https://github.com/ds-sebastian/ars510-radar/issues/275). Draft text kept
+here for the record. Written against `ds-sebastian/ars510-radar`'s *Research finding or idea* template
+(`.github/ISSUE_TEMPLATE/research_finding.yml`).
 
 Why this goes to Seb and not sunnypilot: `docs/15` names "a research finding" as the channel for sharing
 recorded PCS/AEB evidence, and Goal-2 item 3 asks for exactly this configuration.
