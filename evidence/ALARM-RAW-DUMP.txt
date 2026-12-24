@@ -1,0 +1,786 @@
+########## RAW DUMP 1: 0x100 payload census, segment 000000ec--2ca918d483--19 ##########
+# produced by ./work/deepdive_alarm.py (verified output)
+#   00000000000000  x586
+#   02000000000000  x16
+# total 0x100 frames in segment: 602   (60 s at 10 Hz)
+# alarm onset abs logMonoTime = 1187.337 s ; clear = 1188.897 s ; duration 1.560 s (16 frames)
+# NOTE: no FF FF power-up frame present in this segment.
+
+########## RAW DUMP 2: segment 000000ec--19, t in seconds relative to alarm onset (abs logMonoTime 1187.337) ##########
+### frame counts captured: can=901 carState=700 radarState=140 sdState/carControl=1400
+
+--- bus1 0x100 and bus0 PCS-relevant frames: every VALUE CHANGE ---
+  t=  -2.990 bus0  0x320 = 0001ffc4d00000bf
+  t=  -2.990 bus0  0x344 = 0000010000000050
+  t=  -2.980 bus0  0x283 = 0000000000008c
+  t=  -2.960 bus0  0x226 = 4000100000000000
+  t=  -2.930 bus0  0x320 = 0000ffc4d10000bf
+  t=  -2.910 bus1  0x100 = 00000000000000
+  t=  -2.881 bus0  0x33e = 1d7f1180000e00
+  t=  -2.850 bus0  0x366 = 50004018000a00
+  t=  -2.840 bus0  0x320 = 0000ffc4d20000c0
+  t=  -2.780 bus0  0x226 = 4001100000000000
+  t=  -2.780 bus0  0x320 = 0000ffc4d50000c3
+  t=  -2.760 bus0  0x226 = 4000100000000000
+  t=  -2.731 bus0  0x320 = 0000ffc4db0000c9
+  t=  -2.679 bus0  0x320 = 0000ffc0e00000ca
+  t=  -2.679 bus0  0x33e = 1dff1180003700
+  t=  -2.651 bus0  0x366 = 50004117000a00
+  t=  -2.629 bus0  0x320 = 0001ffc0e90000d4
+  t=  -2.581 bus0  0x320 = 0001ffc4ed0000dc
+  t=  -2.530 bus0  0x320 = 0001ffc4f20000e1
+  t=  -2.520 bus0  0x226 = 4001100000000000
+  t=  -2.480 bus0  0x320 = 0001ffc4f40000e3
+  t=  -2.480 bus0  0x33e = 0d7f1180001f00
+  t=  -2.460 bus0  0x226 = 4000100000000000
+  t=  -2.450 bus0  0x366 = 50004196000a00
+  t=  -2.431 bus0  0x320 = 0001ffc4f50000e4
+  t=  -2.411 bus0  0x411 = 0020000000008000
+  t=  -2.400 bus0  0x226 = 4003100000000000
+  t=  -2.390 bus0  0x320 = 0001ffc4f60000e5
+  t=  -2.370 bus0  0x226 = 4000100000000000
+  t=  -2.310 bus0  0x226 = 4001100000000000
+  t=  -2.281 bus0  0x33e = 0c271180002600
+  t=  -2.270 bus0  0x226 = 4000100000000000
+  t=  -2.251 bus0  0x366 = 50004115000a00
+  t=  -2.241 bus0  0x226 = 4001100000000000
+  t=  -2.221 bus0  0x226 = 4000100000000000
+  t=  -2.130 bus0  0x320 = 0001ffc4f70000e6
+  t=  -2.120 bus0  0x226 = 4001100000000000
+  t=  -2.081 bus0  0x33e = 0ba71180000600
+  t=  -2.061 bus0  0x226 = 4000100000000000
+  t=  -2.050 bus0  0x366 = 50004094000a00
+  t=  -1.881 bus0  0x33e = 0ae31180000300
+  t=  -1.851 bus0  0x366 = 50004013000a00
+  t=  -1.740 bus0  0x320 = 0001ffc4f30000e2
+  t=  -1.680 bus0  0x320 = 0001ffc4f10000e0
+  t=  -1.680 bus0  0x33e = 0a221180000300
+  t=  -1.651 bus0  0x366 = 50004012000a00
+  t=  -1.630 bus0  0x320 = 0001ffc4f00000df
+  t=  -1.620 bus0  0x226 = 4001100000000000
+  t=  -1.580 bus0  0x226 = 4000100000000000
+  t=  -1.580 bus0  0x320 = 0001ffc4ee0000dd
+  t=  -1.530 bus0  0x320 = 0001ffc4e90000d8
+  t=  -1.490 bus0  0x320 = 0001ffc4e40000d3
+  t=  -1.481 bus0  0x33e = 09a31180000900
+  t=  -1.451 bus0  0x366 = 50004011000a00
+  t=  -1.431 bus0  0x226 = 4001100000000000
+  t=  -1.431 bus0  0x320 = 0001ffc4e00000cf
+  t=  -1.410 bus0  0x226 = 4000100000000000
+  t=  -1.380 bus0  0x320 = 0001ffc4de0000cd
+  t=  -1.331 bus0  0x320 = 0001ffc4da0000c9
+  t=  -1.281 bus0  0x320 = 0001ffc4d80000c7
+  t=  -1.281 bus0  0x33e = 09711180003300
+  t=  -1.251 bus0  0x366 = 50004010000a00
+  t=  -1.231 bus0  0x320 = 0001ffc4d40000c3
+  t=  -1.180 bus0  0x320 = 0001ffc4cf0000be
+  t=  -1.130 bus0  0x320 = 0001ffc4cc0000bb
+  t=  -1.080 bus0  0x33e = 08ff1180002100
+  t=  -1.050 bus0  0x366 = 50004010000200
+  t=  -1.040 bus0  0x320 = 0001ffc4ca0000b9
+  t=  -0.980 bus0  0x320 = 0001ffc4cb0000ba
+  t=  -0.931 bus0  0x320 = 0001ffc4c90000b8
+  t=  -0.890 bus0  0x320 = 0001ffc4c70000b6
+  t=  -0.880 bus0  0x33e = 08ff1180000a00
+  t=  -0.850 bus0  0x366 = 5000410e000200
+  t=  -0.830 bus0  0x320 = 0000ffc4c50000b3
+  t=  -0.730 bus0  0x320 = 0000ffc4c70000b5
+  t=  -0.720 bus0  0x226 = 4001100000000000
+  t=  -0.680 bus0  0x226 = 4000100000000000
+  t=  -0.680 bus0  0x320 = 0000ffc4cd0000bb
+  t=  -0.680 bus0  0x33e = 18ff1180002500
+  t=  -0.660 bus0  0x226 = 4001100000000000
+  t=  -0.650 bus0  0x366 = 5000420e000200
+  t=  -0.628 bus0  0x226 = 4000100000000000
+  t=  -0.628 bus0  0x320 = 0000ffc4d40000c2
+  t=  -0.580 bus0  0x320 = 0000ffc0dc0000c6
+  t=  -0.530 bus0  0x320 = 0000ffc0e70000d1
+  t=  -0.481 bus0  0x320 = 0001ffc0ec0000d7
+  t=  -0.481 bus0  0x33e = 18bf1180003700
+  t=  -0.451 bus0  0x366 = 5000420d000200
+  t=  -0.431 bus0  0x320 = 0001ffc4f00000df
+  t=  -0.390 bus0  0x320 = 0001ffc4f20000e1
+  t=  -0.331 bus0  0x320 = 0001ffc4f50000e4
+  t=  -0.290 bus0  0x320 = 0001ffc4f70000e6
+  t=  -0.280 bus0  0x33e = 079a1180003100
+  t=  -0.260 bus0  0x226 = 4002100000000000
+  t=  -0.250 bus0  0x366 = 5000410c000200
+  t=  -0.231 bus0  0x226 = 4001100000000000
+  t=  -0.231 bus0  0x320 = 0001ffc4f90000e8
+  t=  -0.210 bus0  0x226 = 4000100000000000
+  t=  -0.181 bus0  0x320 = 0001ffc4fc0000eb
+  t=  -0.171 bus0  0x226 = 4001100000000000
+  t=  -0.138 bus0  0x320 = 0001ffc4fb0000ea
+  t=  -0.120 bus0  0x226 = 4000100000000000
+  t=  -0.090 bus0  0x226 = 4007100000000000
+  t=  -0.081 bus0  0x320 = 0001ffc4fc0000eb
+  t=  -0.081 bus0  0x33e = f6941180001f00
+  t=  -0.060 bus0  0x226 = 401c100000000000
+  t=  -0.051 bus0  0x366 = 5000408c000200
+  t=  -0.029 bus0  0x226 = 4023100020000000
+  t=  -0.000 bus0  0x226 = 4031100020000000
+  t=  -0.000 bus0  0x283 = 0000000000028e
+  t=  -0.000 bus0  0x411 = 1020000300008000
+  t=  -0.000 bus1  0x100 = 02000000000000
+  t=  +0.010 bus0  0x320 = 0001ffc0fa0000e5
+  t=  +0.010 bus0  0x344 = 0000030000000052
+  t=  +0.019 bus0  0x33e = f5921180002180
+  t=  +0.019 bus0  0x366 = 5004400b000200
+  t=  +0.040 bus0  0x226 = 4034100020000000
+  t=  +0.060 bus0  0x226 = 4035100020000000
+  t=  +0.070 bus0  0x320 = 0001ffc0f60000e1
+  t=  +0.099 bus0  0x226 = 4038100020000000
+  t=  +0.119 bus0  0x226 = 403e100020000000
+  t=  +0.119 bus0  0x320 = 0001ffc0f40000df
+  t=  +0.150 bus0  0x226 = 4043100020000000
+  t=  +0.169 bus0  0x320 = 0001ffc0ef0000da
+  t=  +0.179 bus0  0x226 = 4046100020000000
+  t=  +0.189 bus0  0x33e = f5521180003780
+  t=  +0.189 bus0  0x366 = 50043f8a000200
+  t=  +0.210 bus0  0x226 = 4045100020000000
+  t=  +0.220 bus0  0x320 = 0001ffc0eb0000d6
+  t=  +0.270 bus0  0x320 = 0001ffc0e80000d3
+  t=  +0.320 bus0  0x320 = 0001ffc0e60000d1
+  t=  +0.320 bus0  0x33e = 05131180003a80
+  t=  +0.349 bus0  0x366 = 50043f89000200
+  t=  +0.360 bus0  0x320 = 0001ffc0e40000cf
+  t=  +0.419 bus0  0x320 = 0001ffc0e10000cc
+  t=  +0.429 bus0  0x226 = 4046100020000000
+  t=  +0.451 bus0  0x226 = 404d100020000000
+  t=  +0.470 bus0  0x320 = 0001ffc0e20000cd
+  t=  +0.480 bus0  0x226 = 4051100020000000
+  t=  +0.519 bus0  0x226 = 4054100020000000
+  t=  +0.519 bus0  0x320 = 0001ffc0e00000cb
+  t=  +0.519 bus0  0x33e = 04961180003d80
+  t=  +0.539 bus0  0x226 = 4057100020000000
+  t=  +0.550 bus0  0x366 = 50044008000200
+  t=  +0.569 bus0  0x320 = 0001ffc0dc0000c7
+  t=  +0.579 bus0  0x226 = 405b100020000000
+  t=  +0.600 bus0  0x226 = 4060100020000000
+  t=  +0.610 bus0  0x320 = 0000ffc0d90000c3
+  t=  +0.639 bus0  0x226 = 4065100020000000
+  t=  +0.669 bus0  0x226 = 406a100020000000
+  t=  +0.669 bus0  0x320 = 0000ffc0d70000c1
+  t=  +0.690 bus0  0x226 = 4071100020000000
+  t=  +0.719 bus0  0x226 = 4074100020000000
+  t=  +0.719 bus0  0x320 = 0000ffc0d50000bf
+  t=  +0.719 bus0  0x33e = 147f1180003d80
+  t=  +0.749 bus0  0x366 = 50044087000a00
+  t=  +0.760 bus0  0x226 = 4077100020000000
+  t=  +0.770 bus0  0x320 = 0000ffc0d20000bc
+  t=  +0.780 bus0  0x226 = 407a100020000000
+  t=  +0.810 bus0  0x226 = 407c100020000000
+  t=  +0.820 bus0  0x320 = 0000ffc0ce0000b8
+  t=  +0.850 bus0  0x226 = 407b100020000000
+  t=  +0.871 bus0  0x320 = 0000ffc0ca0000b4
+  t=  +0.899 bus0  0x226 = 407a100020000000
+  t=  +0.920 bus0  0x320 = 0000ffc0c60000b0
+  t=  +0.920 bus0  0x33e = 147f1480000880
+  t=  +0.949 bus0  0x366 = 50044187000a00
+  t=  +0.969 bus0  0x320 = 0000ffc0c40000ae
+  t=  +1.019 bus0  0x320 = 0000ffc0c20000ac
+  t=  +1.030 bus0  0x226 = 4079100020000000
+  t=  +1.120 bus0  0x226 = 4078100020000000
+  t=  +1.120 bus0  0x320 = 0000ffc0c10000ab
+  t=  +1.120 bus0  0x33e = 24bf1480000480
+  t=  +1.149 bus0  0x366 = 50044386000a00
+  t=  +1.170 bus0  0x320 = 0000ffc0c30000ad
+  t=  +1.220 bus0  0x320 = 0000ffc0c10000ab
+  t=  +1.260 bus0  0x226 = 4079100020000000
+  t=  +1.270 bus0  0x320 = 0000ffc0c20000ac
+  t=  +1.290 bus0  0x226 = 4078100020000000
+  t=  +1.312 bus0  0x320 = 0000ffc0c00000aa
+  t=  +1.319 bus0  0x226 = 4079100020000000
+  t=  +1.319 bus0  0x33e = 253f1480001080
+  t=  +1.349 bus0  0x366 = 50044505000a00
+  t=  +1.359 bus0  0x226 = 4078100020000000
+  t=  +1.371 bus0  0x320 = 0000ffc0c10000ab
+  t=  +1.420 bus0  0x320 = 0000ffc0c20000ac
+  t=  +1.470 bus0  0x226 = 4077100020000000
+  t=  +1.470 bus0  0x320 = 0000ffc0c30000ad
+  t=  +1.510 bus0  0x320 = 0000ffc0c20000ac
+  t=  +1.520 bus0  0x33e = 253f1480003d80
+  t=  +1.550 bus0  0x366 = 50044685000a00
+  t=  +1.560 bus0  0x226 = 4075100020000000
+  t=  +1.560 bus0  0x344 = 0000010000000050
+  t=  +1.560 bus0  0x411 = 0020000000008000
+  t=  +1.560 bus1  0x100 = 00000000000000
+  t=  +1.580 bus0  0x283 = 0000000000008c
+  t=  +1.580 bus0  0x366 = 50004685000a00
+  t=  +1.600 bus0  0x226 = 4071100020000000
+  t=  +1.620 bus0  0x226 = 406e100020000000
+  t=  +1.660 bus0  0x226 = 406c100020000000
+  t=  +1.660 bus0  0x320 = 0000ffc0c30000ad
+  t=  +1.679 bus0  0x226 = 406a100020000000
+  t=  +1.710 bus0  0x226 = 4066100020000000
+  t=  +1.720 bus0  0x33e = 277f1480003c00
+  t=  +1.749 bus0  0x226 = 4063100020000000
+  t=  +1.749 bus0  0x366 = 50004884000a00
+  t=  +1.769 bus0  0x320 = 0000ffc0c40000ae
+  t=  +1.779 bus0  0x226 = 405e100020000000
+  t=  +1.800 bus0  0x226 = 4058100020000000
+  t=  +1.810 bus0  0x320 = 0000ffc0c60000b0
+  t=  +1.830 bus0  0x226 = 4054100020000000
+  t=  +1.860 bus0  0x226 = 4050100020000000
+  t=  +1.869 bus0  0x320 = 0000ffc0ca0000b4
+  t=  +1.890 bus0  0x226 = 404d100020000000
+  t=  +1.920 bus0  0x226 = 404c100020000000
+  t=  +1.920 bus0  0x320 = 0000ffc0cb0000b5
+  t=  +1.920 bus0  0x33e = 297f1480003700
+  t=  +1.950 bus0  0x366 = 50004984000a00
+  t=  +1.960 bus0  0x320 = 0000ffc0cf0000b9
+  t=  +2.011 bus0  0x320 = 0000ffc0d30000bd
+  t=  +2.070 bus0  0x226 = 404d100020000000
+  t=  +2.070 bus0  0x320 = 0000fec0d50000be
+  t=  +2.100 bus0  0x226 = 404c900020000000
+  t=  +2.110 bus0  0x320 = 0000fec0d70000c0
+  t=  +2.120 bus0  0x33e = 1aff1480003700
+  t=  +2.140 bus0  0x226 = 404d900020000000
+  t=  +2.149 bus0  0x366 = 50004a83000a00
+  t=  +2.170 bus0  0x320 = 0000fec0db0000c4
+  t=  +2.220 bus0  0x320 = 0000fec0dc0000c5
+  t=  +2.260 bus0  0x320 = 0000fec0dd0000c6
+  t=  +2.310 bus0  0x226 = 404c900020000000
+  t=  +2.320 bus0  0x33e = 1fff1480003800
+  t=  +2.350 bus0  0x366 = 50004b83000a00
+  t=  +2.370 bus0  0x226 = 404b900020000000
+  t=  +2.370 bus0  0x320 = 0000fec0df0000c8
+  t=  +2.409 bus0  0x226 = 404a900020000000
+  t=  +2.459 bus0  0x226 = 4049900020000000
+  t=  +2.469 bus0  0x320 = 0000fec0e20000cb
+  t=  +2.490 bus0  0x226 = 4048900020000000
+  t=  +2.551 bus0  0x226 = 4047900020000000
+  t=  +2.551 bus0  0x366 = 50004c03000200
+  t=  +2.560 bus0  0x320 = 0000fec0e60000cf
+  t=  +2.670 bus0  0x226 = 4046900020000000
+  t=  +2.670 bus0  0x320 = 0000fec0eb0000d4
+  t=  +2.719 bus0  0x320 = 0000fec0ec0000d5
+  t=  +2.750 bus0  0x366 = 50004d06380a00
+  t=  +2.811 bus0  0x320 = 0000fec0ef0000d8
+  t=  +2.830 bus0  0x226 = 4044900020000000
+  t=  +2.850 bus0  0x226 = 4040900020000000
+  t=  +2.871 bus0  0x320 = 0000fec0f10000da
+  t=  +2.879 bus0  0x226 = 403f900020000000
+  t=  +2.910 bus0  0x226 = 403e900020000000
+  t=  +2.920 bus0  0x320 = 0000fec0f30000dc
+  t=  +2.920 bus0  0x33e = 0fff3480003900
+  t=  +2.940 bus0  0x226 = 403d900020000000
+  t=  +2.950 bus0  0x366 = 50004d86380a00
+  t=  +2.969 bus0  0x320 = 0000fec0f40000dd
+  t=  +2.980 bus0  0x226 = 403e900020000000
+  t=  +3.019 bus0  0x320 = 0000fec0f50000de
+  t=  +3.069 bus0  0x320 = 0000fec0f90000e2
+  t=  +3.119 bus0  0x320 = 0000fec0fb0000e4
+  t=  +3.170 bus0  0x320 = 0000fec0fe0000e7
+  t=  +3.269 bus0  0x320 = 0000fec0ff0000e8
+  t=  +3.310 bus0  0x320 = 0000fec0000000e9
+  t=  +3.360 bus0  0x226 = 403f900020000000
+  t=  +3.360 bus0  0x320 = 0000ffc0000000ea
+  t=  +3.390 bus0  0x226 = 403e900020000000
+  t=  +3.419 bus0  0x226 = 403f900020000000
+  t=  +3.450 bus0  0x226 = 403e900020000000
+  t=  +3.520 bus0  0x226 = 403f900020000000
+  t=  +3.540 bus0  0x226 = 403e900020000000
+  t=  +3.599 bus0  0x226 = 403f900020000000
+  t=  +3.750 bus0  0x226 = 403e900020000000
+  t=  +3.780 bus0  0x226 = 403f900020000000
+
+--- carState (deduped on value tuple) ---
+  t=  -2.998 vEgo=  7.88 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.988 vEgo=  7.86 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.978 vEgo=  7.85 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.969 vEgo=  7.83 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.959 vEgo=  7.81 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.948 vEgo=  7.80 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.939 vEgo=  7.78 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.928 vEgo=  7.76 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.918 vEgo=  7.74 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.908 vEgo=  7.72 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.899 vEgo=  7.70 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.889 vEgo=  7.68 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.879 vEgo=  7.66 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.868 vEgo=  7.64 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.858 vEgo=  7.63 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.848 vEgo=  7.62 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.828 vEgo=  7.61 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.818 vEgo=  7.59 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.799 vEgo=  7.58 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.789 vEgo=  7.57 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.768 vEgo=  7.56 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.758 vEgo=  7.55 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.719 vEgo=  7.54 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.508 vEgo=  7.53 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.478 vEgo=  7.52 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.458 vEgo=  7.51 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.429 vEgo=  7.50 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.419 vEgo=  7.49 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.408 vEgo=  7.48 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.388 vEgo=  7.47 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.368 vEgo=  7.46 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.339 vEgo=  7.45 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.318 vEgo=  7.44 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.279 vEgo=  7.43 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.249 vEgo=  7.42 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.219 vEgo=  7.41 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.209 vEgo=  7.40 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.189 vEgo=  7.39 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.169 vEgo=  7.38 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.139 vEgo=  7.37 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.108 vEgo=  7.36 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.069 vEgo=  7.35 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -2.048 vEgo=  7.34 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.989 vEgo=  7.33 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.969 vEgo=  7.32 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.938 vEgo=  7.31 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.928 vEgo=  7.30 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.919 vEgo=  7.29 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.909 vEgo=  7.28 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.888 vEgo=  7.27 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.879 vEgo=  7.26 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.869 vEgo=  7.25 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.828 vEgo=  7.24 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.819 vEgo=  7.23 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.808 vEgo=  7.22 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.789 vEgo=  7.21 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.768 vEgo=  7.20 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.759 vEgo=  7.19 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.749 vEgo=  7.18 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.738 vEgo=  7.16 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.729 vEgo=  7.15 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.718 vEgo=  7.14 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.708 vEgo=  7.13 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.699 vEgo=  7.12 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.688 vEgo=  7.11 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.678 vEgo=  7.10 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.668 vEgo=  7.09 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.659 vEgo=  7.08 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.649 vEgo=  7.07 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.639 vEgo=  7.05 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.628 vEgo=  7.04 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.618 vEgo=  7.03 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.608 vEgo=  7.02 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.599 vEgo=  7.00 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.589 vEgo=  6.99 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.578 vEgo=  6.97 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.568 vEgo=  6.96 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.559 vEgo=  6.94 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.549 vEgo=  6.93 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.538 vEgo=  6.92 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.528 vEgo=  6.90 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.519 vEgo=  6.88 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.509 vEgo=  6.87 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.498 vEgo=  6.85 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.488 vEgo=  6.83 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.479 vEgo=  6.81 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.468 vEgo=  6.80 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.458 vEgo=  6.78 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.449 vEgo=  6.76 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.439 vEgo=  6.74 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.429 vEgo=  6.72 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.418 vEgo=  6.71 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.408 vEgo=  6.69 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.399 vEgo=  6.67 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.389 vEgo=  6.65 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.378 vEgo=  6.63 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.368 vEgo=  6.61 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.359 vEgo=  6.59 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.346 vEgo=  6.57 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.339 vEgo=  6.55 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.329 vEgo=  6.53 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.319 vEgo=  6.51 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.308 vEgo=  6.48 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.298 vEgo=  6.46 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.288 vEgo=  6.43 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.279 vEgo=  6.40 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.269 vEgo=  6.38 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.258 vEgo=  6.36 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.249 vEgo=  6.33 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.238 vEgo=  6.31 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.229 vEgo=  6.28 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.219 vEgo=  6.26 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.209 vEgo=  6.24 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.199 vEgo=  6.22 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.189 vEgo=  6.20 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.178 vEgo=  6.17 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.168 vEgo=  6.15 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.158 vEgo=  6.13 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.149 vEgo=  6.10 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.139 vEgo=  6.08 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.128 vEgo=  6.06 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.118 vEgo=  6.03 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.108 vEgo=  6.01 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.099 vEgo=  5.99 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.089 vEgo=  5.97 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.078 vEgo=  5.95 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.069 vEgo=  5.92 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.058 vEgo=  5.90 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.048 vEgo=  5.88 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.038 vEgo=  5.86 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.028 vEgo=  5.83 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.019 vEgo=  5.81 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -1.009 vEgo=  5.78 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.999 vEgo=  5.76 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.988 vEgo=  5.74 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.978 vEgo=  5.71 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.968 vEgo=  5.69 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.959 vEgo=  5.67 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.949 vEgo=  5.65 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.938 vEgo=  5.62 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.929 vEgo=  5.59 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.918 vEgo=  5.57 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.908 vEgo=  5.54 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.898 vEgo=  5.52 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.888 vEgo=  5.49 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.878 vEgo=  5.47 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.869 vEgo=  5.44 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.858 vEgo=  5.42 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.849 vEgo=  5.40 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.839 vEgo=  5.38 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.829 vEgo=  5.35 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.818 vEgo=  5.33 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.808 vEgo=  5.31 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.798 vEgo=  5.28 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.789 vEgo=  5.26 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.779 vEgo=  5.25 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.768 vEgo=  5.23 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.759 vEgo=  5.22 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.747 vEgo=  5.20 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.738 vEgo=  5.18 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.728 vEgo=  5.17 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.719 vEgo=  5.16 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.708 vEgo=  5.15 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.699 vEgo=  5.14 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.689 vEgo=  5.13 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.678 vEgo=  5.12 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.659 vEgo=  5.11 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.626 vEgo=  5.10 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.179 vEgo=  5.09 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.108 vEgo=  5.08 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.098 vEgo=  5.07 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.079 vEgo=  5.06 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.049 vEgo=  5.05 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.038 vEgo=  5.04 m/s  brakePressed=False  cruiseEnabled=True
+  t=  -0.027 vEgo=  5.03 m/s  brakePressed=True  cruiseEnabled=True
+  t=  -0.018 vEgo=  5.02 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.002 vEgo=  5.01 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.012 vEgo=  4.99 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.021 vEgo=  4.98 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.031 vEgo=  4.97 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.042 vEgo=  4.96 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.051 vEgo=  4.95 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.062 vEgo=  4.94 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.072 vEgo=  4.93 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.082 vEgo=  4.92 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.101 vEgo=  4.91 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.112 vEgo=  4.89 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.121 vEgo=  4.88 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.132 vEgo=  4.86 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.142 vEgo=  4.85 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.152 vEgo=  4.84 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.161 vEgo=  4.82 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.171 vEgo=  4.81 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.181 vEgo=  4.80 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.191 vEgo=  4.78 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.202 vEgo=  4.77 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.212 vEgo=  4.76 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.221 vEgo=  4.75 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.232 vEgo=  4.73 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.242 vEgo=  4.72 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.251 vEgo=  4.70 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.262 vEgo=  4.69 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.272 vEgo=  4.67 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.281 vEgo=  4.66 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.291 vEgo=  4.64 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.301 vEgo=  4.63 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.312 vEgo=  4.61 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.322 vEgo=  4.60 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.332 vEgo=  4.59 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.342 vEgo=  4.57 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.351 vEgo=  4.56 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.362 vEgo=  4.54 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.372 vEgo=  4.53 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.382 vEgo=  4.51 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.391 vEgo=  4.50 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.404 vEgo=  4.49 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.421 vEgo=  4.48 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.431 vEgo=  4.47 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.441 vEgo=  4.45 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.453 vEgo=  4.43 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.462 vEgo=  4.41 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.472 vEgo=  4.39 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.481 vEgo=  4.37 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.492 vEgo=  4.36 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.502 vEgo=  4.34 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.511 vEgo=  4.33 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.521 vEgo=  4.31 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.531 vEgo=  4.29 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.541 vEgo=  4.27 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.552 vEgo=  4.25 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.561 vEgo=  4.23 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.571 vEgo=  4.21 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.581 vEgo=  4.20 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.592 vEgo=  4.18 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.601 vEgo=  4.16 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.612 vEgo=  4.14 m/s  brakePressed=True  cruiseEnabled=True
+  t=  +0.622 vEgo=  4.12 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.631 vEgo=  4.10 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.641 vEgo=  4.08 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.651 vEgo=  4.06 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.661 vEgo=  4.04 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.671 vEgo=  4.02 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.682 vEgo=  4.00 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.692 vEgo=  3.97 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.701 vEgo=  3.95 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.711 vEgo=  3.93 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.721 vEgo=  3.90 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.731 vEgo=  3.88 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.742 vEgo=  3.86 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.751 vEgo=  3.84 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.762 vEgo=  3.81 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.772 vEgo=  3.79 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.781 vEgo=  3.76 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.792 vEgo=  3.74 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.803 vEgo=  3.71 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.811 vEgo=  3.69 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.822 vEgo=  3.66 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.832 vEgo=  3.63 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.841 vEgo=  3.61 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.852 vEgo=  3.58 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.861 vEgo=  3.56 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.873 vEgo=  3.53 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.881 vEgo=  3.50 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.891 vEgo=  3.47 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.901 vEgo=  3.45 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.912 vEgo=  3.42 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.922 vEgo=  3.39 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.931 vEgo=  3.36 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.942 vEgo=  3.34 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.951 vEgo=  3.31 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.961 vEgo=  3.28 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.972 vEgo=  3.26 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.982 vEgo=  3.23 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +0.992 vEgo=  3.21 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.002 vEgo=  3.18 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.011 vEgo=  3.16 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.021 vEgo=  3.13 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.032 vEgo=  3.11 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.042 vEgo=  3.08 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.052 vEgo=  3.06 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.061 vEgo=  3.03 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.071 vEgo=  3.00 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.081 vEgo=  2.98 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.092 vEgo=  2.95 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.101 vEgo=  2.93 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.111 vEgo=  2.91 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.122 vEgo=  2.88 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.132 vEgo=  2.85 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.142 vEgo=  2.83 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.151 vEgo=  2.80 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.162 vEgo=  2.78 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.172 vEgo=  2.75 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.182 vEgo=  2.73 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.191 vEgo=  2.70 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.201 vEgo=  2.68 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.212 vEgo=  2.66 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.221 vEgo=  2.63 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.232 vEgo=  2.61 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.242 vEgo=  2.58 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.255 vEgo=  2.56 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.261 vEgo=  2.53 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.272 vEgo=  2.50 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.281 vEgo=  2.48 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.292 vEgo=  2.45 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.302 vEgo=  2.43 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.315 vEgo=  2.40 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.321 vEgo=  2.38 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.331 vEgo=  2.36 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.341 vEgo=  2.33 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.351 vEgo=  2.30 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.361 vEgo=  2.28 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.374 vEgo=  2.26 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.381 vEgo=  2.23 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.391 vEgo=  2.21 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.401 vEgo=  2.18 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.412 vEgo=  2.15 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.422 vEgo=  2.13 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.431 vEgo=  2.11 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.441 vEgo=  2.08 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.451 vEgo=  2.06 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.461 vEgo=  2.03 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.472 vEgo=  2.01 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.482 vEgo=  1.98 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.492 vEgo=  1.96 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.501 vEgo=  1.93 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.512 vEgo=  1.91 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.521 vEgo=  1.88 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.532 vEgo=  1.86 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.541 vEgo=  1.83 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.552 vEgo=  1.81 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.562 vEgo=  1.78 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.572 vEgo=  1.76 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.582 vEgo=  1.73 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.591 vEgo=  1.71 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.601 vEgo=  1.69 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.612 vEgo=  1.66 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.621 vEgo=  1.64 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.632 vEgo=  1.61 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.642 vEgo=  1.59 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.651 vEgo=  1.56 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.663 vEgo=  1.54 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.672 vEgo=  1.51 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.681 vEgo=  1.49 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.692 vEgo=  1.47 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.702 vEgo=  1.44 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.712 vEgo=  1.42 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.722 vEgo=  1.40 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.732 vEgo=  1.38 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.740 vEgo=  1.35 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.751 vEgo=  1.33 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.761 vEgo=  1.31 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.771 vEgo=  1.29 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.781 vEgo=  1.27 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.794 vEgo=  1.25 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.801 vEgo=  1.23 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.812 vEgo=  1.21 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.821 vEgo=  1.20 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.832 vEgo=  1.18 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.842 vEgo=  1.16 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.854 vEgo=  1.14 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.861 vEgo=  1.12 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.871 vEgo=  1.11 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.881 vEgo=  1.09 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.892 vEgo=  1.08 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.902 vEgo=  1.06 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.912 vEgo=  1.05 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.922 vEgo=  1.03 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.932 vEgo=  1.02 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.942 vEgo=  1.00 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.951 vEgo=  0.99 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.962 vEgo=  0.98 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.972 vEgo=  0.96 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.982 vEgo=  0.95 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +1.992 vEgo=  0.94 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.001 vEgo=  0.92 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.013 vEgo=  0.91 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.022 vEgo=  0.89 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.031 vEgo=  0.88 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.041 vEgo=  0.87 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.052 vEgo=  0.85 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.061 vEgo=  0.84 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.072 vEgo=  0.83 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.081 vEgo=  0.82 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.092 vEgo=  0.80 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.102 vEgo=  0.79 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.112 vEgo=  0.78 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.122 vEgo=  0.76 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.131 vEgo=  0.75 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.142 vEgo=  0.74 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.151 vEgo=  0.72 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.161 vEgo=  0.71 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.172 vEgo=  0.70 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.182 vEgo=  0.68 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.192 vEgo=  0.67 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.201 vEgo=  0.66 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.211 vEgo=  0.64 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.221 vEgo=  0.63 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.231 vEgo=  0.62 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.241 vEgo=  0.60 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.252 vEgo=  0.59 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.262 vEgo=  0.58 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.271 vEgo=  0.57 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.281 vEgo=  0.55 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.291 vEgo=  0.54 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.301 vEgo=  0.53 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.312 vEgo=  0.52 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.322 vEgo=  0.51 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.331 vEgo=  0.49 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.341 vEgo=  0.48 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.351 vEgo=  0.47 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.362 vEgo=  0.46 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.372 vEgo=  0.45 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.382 vEgo=  0.44 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.392 vEgo=  0.42 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.401 vEgo=  0.41 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.411 vEgo=  0.40 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.421 vEgo=  0.39 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.431 vEgo=  0.38 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.442 vEgo=  0.37 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.451 vEgo=  0.36 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.461 vEgo=  0.35 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.471 vEgo=  0.33 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.481 vEgo=  0.32 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.492 vEgo=  0.31 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.512 vEgo=  0.30 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.521 vEgo=  0.29 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.541 vEgo=  0.28 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.553 vEgo=  0.27 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.562 vEgo=  0.26 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.572 vEgo=  0.25 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.581 vEgo=  0.24 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.592 vEgo=  0.23 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.601 vEgo=  0.22 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.611 vEgo=  0.21 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.632 vEgo=  0.19 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.640 vEgo=  0.18 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.652 vEgo=  0.17 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.661 vEgo=  0.16 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.672 vEgo=  0.15 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.682 vEgo=  0.13 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.692 vEgo=  0.10 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.701 vEgo=  0.07 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.711 vEgo=  0.05 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.721 vEgo=  0.02 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.732 vEgo=  0.00 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.742 vEgo= -0.01 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.752 vEgo= -0.03 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.761 vEgo= -0.04 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.771 vEgo= -0.05 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.791 vEgo= -0.06 m/s  brakePressed=True  cruiseEnabled=False
+  t=  +2.941 vEgo= -0.02 m/s  brakePressed=True  cruiseEnabled=False
+
+--- selfdriveState / carControl (deduped) ---
+  t=  -2.995 (True, True, 'overriding')
+  t=  -2.994 (None, None, 'longActive=True latActive=True')
+  t=  -2.953 (None, None, 'longActive=False latActive=True')
+  t=  -2.566 (True, True, 'enabled')
+  t=  -0.024 (False, False, 'disabled')
+  t=  +2.525 (None, None, 'longActive=False latActive=False')
+
+--- radarState leadOne (every 4th sample) ---
+  t=  -2.979 present=True dRel=  19.90 vRel=  -3.88 vLeadK=   3.87 radar=True trackId=22
+  t=  -2.779 present=True dRel=  19.20 vRel=  -3.62 vLeadK=   3.75 radar=True trackId=22
+  t=  -2.579 present=True dRel=  18.33 vRel=  -3.38 vLeadK=   3.83 radar=True trackId=22
+  t=  -2.379 present=True dRel=  17.65 vRel=  -3.38 vLeadK=   3.92 radar=True trackId=22
+  t=  -2.179 present=True dRel=  16.98 vRel=  -3.50 vLeadK=   3.88 radar=True trackId=22
+  t=  -1.979 present=True dRel=  16.27 vRel=  -3.62 vLeadK=   3.78 radar=True trackId=22
+  t=  -1.779 present=True dRel=  15.55 vRel=  -3.62 vLeadK=   3.62 radar=True trackId=22
+  t=  -1.579 present=True dRel=  14.82 vRel=  -3.75 vLeadK=   3.35 radar=True trackId=22
+  t=  -1.379 present=True dRel=  13.85 vRel=  -3.75 vLeadK=   3.03 radar=True trackId=22
+  t=  -1.179 present=True dRel=  13.35 vRel=  -3.75 vLeadK=   2.61 radar=True trackId=22
+  t=  -0.979 present=True dRel=  12.65 vRel=  -3.62 vLeadK=   2.15 radar=True trackId=22
+  t=  -0.779 present=True dRel=  11.60 vRel=  -3.38 vLeadK=   1.79 radar=True trackId=22
+  t=  -0.579 present=True dRel=  11.18 vRel=  -3.25 vLeadK=   1.60 radar=True trackId=22
+  t=  -0.379 present=True dRel=  10.57 vRel=  -3.12 vLeadK=   1.64 radar=True trackId=22
+  t=  -0.179 present=True dRel=   9.95 vRel=  -3.38 vLeadK=   1.59 radar=True trackId=22
+  t=  +0.021 present=True dRel=   9.05 vRel=  -3.62 vLeadK=   1.43 radar=True trackId=22
+  t=  +0.222 present=True dRel=   8.40 vRel=  -3.88 vLeadK=   1.03 radar=True trackId=22
+  t=  +0.421 present=True dRel=   7.43 vRel=  -3.75 vLeadK=   0.69 radar=True trackId=22
+  t=  +0.621 present=True dRel=   6.95 vRel=  -3.75 vLeadK=   0.39 radar=True trackId=22
+  t=  +0.821 present=True dRel=   6.05 vRel=  -3.50 vLeadK=   0.13 radar=True trackId=22
+  t=  +1.021 present=True dRel=   5.43 vRel=  -3.12 vLeadK=  -0.10 radar=True trackId=22
+  t=  +1.221 present=True dRel=   4.80 vRel=  -2.50 vLeadK=  -0.18 radar=True trackId=22
+  t=  +1.421 present=True dRel=   4.38 vRel=  -2.12 vLeadK=  -0.17 radar=True trackId=22
+  t=  +1.621 present=True dRel=   3.95 vRel=  -1.75 vLeadK=  -0.22 radar=True trackId=22
+  t=  +1.821 present=True dRel=   3.62 vRel=  -1.25 vLeadK=  -0.22 radar=True trackId=22
+  t=  +2.021 present=True dRel=   3.38 vRel=  -0.88 vLeadK=  -0.14 radar=True trackId=22
+  t=  +2.222 present=True dRel=   3.10 vRel=  -0.62 vLeadK=  -0.08 radar=True trackId=22
+  t=  +2.421 present=True dRel=   3.00 vRel=  -0.50 vLeadK=  -0.09 radar=True trackId=22
+  t=  +2.621 present=True dRel=   2.90 vRel=  -0.25 vLeadK=  -0.09 radar=True trackId=22
+  t=  +2.821 present=True dRel=   2.85 vRel=   0.00 vLeadK=  -0.07 radar=True trackId=22
+  t=  +3.021 present=True dRel=   2.88 vRel=   0.00 vLeadK=  -0.04 radar=True trackId=22
+  t=  +3.222 present=True dRel=   2.85 vRel=   0.00 vLeadK=  -0.01 radar=True trackId=22
+  t=  +3.421 present=True dRel=   2.83 vRel=   0.00 vLeadK=   0.00 radar=True trackId=22
+  t=  +3.621 present=True dRel=   2.83 vRel=   0.00 vLeadK=   0.01 radar=True trackId=22
+  t=  +3.821 present=True dRel=   2.80 vRel=   0.00 vLeadK=   0.01 radar=True trackId=22
+
+--- 0x100 payload census for the whole segment (from deepdive_alarm.py above) ---

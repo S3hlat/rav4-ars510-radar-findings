@@ -1,0 +1,58 @@
+# RAV4 ARS510 radar — findings and evidence
+
+Working notes, measurements and drafts produced while cross-referencing
+[`ds-sebastian/ars510-radar`](https://github.com/ds-sebastian/ars510-radar),
+[`ds-sebastian/toyota-rav4-openpilot-research`](https://github.com/ds-sebastian/toyota-rav4-openpilot-research)
+and [`kaikozlov/toyota-diagnostics`](https://github.com/kaikozlov/toyota-diagnostics) against a
+2025 RAV4 (TSS2, radar firmware `8821F0R03100`, radar CAN filter, sunnypilot + sunnypilot/opendbc#563).
+
+Filed upstream: [ars510-radar#274](https://github.com/ds-sebastian/ars510-radar/issues/274) — Techstream-derived
+names for the radar's answering DIDs. Also relevant:
+[#273](https://github.com/ds-sebastian/ars510-radar/issues/273) (log-data offer).
+
+## Headline results
+
+1. **A recorded PCS alarm** — `0x100` byte 0 = `0x02`, 16 frames / 1.560 s, at 15:38:37.86 on 2026-12-23,
+   found by a raw-CAN scan of 627 archived segments. Car-bus correlation is tick-exact against the
+   maintainer's documented signature and all three payloads are byte-identical to his alarm-stage values.
+   **Warning stage only** — no brake force, no `PBATRGR` assist trigger (clear in 0 of 11 frames).
+2. **The archive was under-counted ~3×.** Sampled estimates gave 7.2 moving h / 1.8 h above 20 m/s; direct
+   full-corpus measurement gives **8.33 moving h / 5.69 h above 20 m/s**. Per-family sampling was biased
+   because route families range from 1 to 129 segments.
+3. **Eight of the radar's anonymous DIDs have Techstream names**, agreeing with the maintainer's behavioural
+   readings; `0x1035` (Ambient Temperature) is newly named, and `0x2093` ("Front Radar Sensor Function
+   Restriction Mode") is a live lead for the "mute only `0x343`" question.
+4. **One catalog scaling record conflicts with measurement and loses.** `fr_radsen` `0x1018`'s
+   `raw × 25 ÷ 64 − 3000` is arithmetically incompatible with the maintainer's `byte1_always_zero` across
+   2,139 polls; a parked read alone decides it. A matching 1 km/h/LSB encoding exists as `rcs2` `0x100A`.
+5. **The radar's benefit is capped by a non-radar defect**: `radard` drops radar-tracked leads when camera
+   confidence dips below 0.5 (~6.2/h), affecting sunnypilot and StarPilot.
+
+## Contents
+
+| path | what it is |
+|---|---|
+| `drafts/PCS-ALARM-FINDING-DRAFT.md` | the PCS alarm, written to the upstream research-finding template — **not yet filed** |
+| `drafts/ISSUE-273-CORRECTION-DRAFT.md` | correction to the public data offer (highway hours + alarm) — **not yet filed** |
+| `drafts/PR563-test-report-DRAFT-v2.md` | revised sunnypilot test report — **held, not posted** |
+| `reports/TOYO-DID-CROSSREF.md` | catalog ↔ measured-DID cross-reference table |
+| `reports/0x1018-SCALING-CONFLICT.md` | the scaling conflict and its resolution |
+| `reports/SEB-RADAR-GAPS.md` | 26 open gaps in `ars510-radar`, grouped by what each needs |
+| `reports/SEB-RAV4-RESEARCH-CROSSREF.md` | the sibling RAV4 research repo mapped to this car |
+| `evidence/REVIEW-FACTS.md` | machine-extracted numbers (the fact sheet reviewers checked against) |
+| `evidence/ALARM-RAW-DUMP.txt` | every frame value change around the alarm, relative to onset |
+| `evidence/pcs-scan-full.json` | per-segment scan output for all 627 segments |
+| `scanners/` | the rlog scanners (`scan_pcs.py`, `deepdive_alarm.py`, `dump2.py`) |
+
+## Reproducing
+
+Needs the archived rlogs (not published here — they contain GPS and full CAN), `pycapnp` ≥ 2.3,
+`zstandard`, and the cereal schemas from the device that produced the logs. Note pycapnp 2.3 has no
+`StreamReader`; decode via `log.Event.read_multiple()` on a real file after zstd-decompressing.
+
+## Notes
+
+- Every number here was measured from raw logs, not read off a UI. Several were corrected after independent
+  review; the corrections are noted inline rather than silently applied.
+- Dongle ID, VIN and local paths are redacted throughout. Route families are retained because they are
+  already published in ars510-radar#273.
