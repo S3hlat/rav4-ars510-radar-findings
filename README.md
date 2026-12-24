@@ -80,7 +80,7 @@ Recorded so the exact code this corpus was measured against survives an upstream
 | ref | commit | what it pins |
 |---|---|---|
 | `sunnypilot/opendbc` PR #563 head | `328a181a9869e9e0997a65df1706d7769da9fbc1` | the patch actually installed on the comma |
-| sunnypilot/sunnypilot `staging` (host fork) | `a71c3256c` — commit message "sunnypilot v2026.003.000" | the openpilot fork the patch was applied into (not `sunnypilot/opendbc`) |
+| sunnypilot/sunnypilot `staging` at capture time | `a71c3256c` — commit message "sunnypilot v2026.003.000" | the openpilot fork the patch was applied into (not `sunnypilot/opendbc`). **Note:** `staging` is a rolling orphan branch re-cut per release — it now points at `0cd9d37f3` with the same version string, so this sha is reachable by SHA but is no longer any branch tip. Pin by sha, never by branch name. |
 | `commaai/opendbc` PR #3860 head | `dcd0fd01635996c707bf507f7dc5344b9d3cd824` | the `_update_ars510()` decoder we replayed |
 | `ds-sebastian/ars510-radar` `main` | `92ff5d42a202051cc48bfaa4ec2798f923c903c5` | docs state after PRs #276/#277 merged |
 | `ds-sebastian/toyota-rav4-openpilot-research` `main` | `cbc9e222d16c1403993c19a6a52b212ba7c261fa` | sibling research repo at archive time |
