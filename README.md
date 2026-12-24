@@ -11,6 +11,7 @@ Filed upstream on `ds-sebastian/ars510-radar`:
 - [#274](https://github.com/ds-sebastian/ars510-radar/issues/274) — Techstream-derived names for the radar's answering DIDs
 - [#275](https://github.com/ds-sebastian/ars510-radar/issues/275) — the tenth recorded PCS alarm
 - [a correction comment on #273](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8022370745) — fixes the understated highway hours in the original log-data offer
+- [commaai/opendbc#3860](https://github.com/commaai/opendbc/pull/3860) — the maintainer's PR adding the ARS510 ACC-target radar feed for this car class to comma's opendbc (not ours; our independent replay of it: `reports/REPLAY-3860-REPORT.md`)
 
 ## Headline results
 
@@ -40,6 +41,7 @@ Filed upstream on `ds-sebastian/ars510-radar`:
 | `reports/TOYO-DID-CROSSREF.md` | catalog ↔ measured-DID cross-reference — basis for [ars510-radar#274](https://github.com/ds-sebastian/ars510-radar/issues/274) |
 | `reports/0x1018-SCALING-CONFLICT.md` | the scaling conflict and its resolution |
 | `reports/SEB-RADAR-GAPS.md` | 26 open gaps in `ars510-radar`, grouped by what each needs |
+| `reports/REPLAY-3860-REPORT.md` | independent replay of commaai/opendbc#3860 over our 627-segment archive, plus its verification (`REPLAY-3860-VERIFY.md`) |
 | `reports/SEB-RAV4-RESEARCH-CROSSREF.md` | the sibling RAV4 research repo mapped to this car |
 | `evidence/REVIEW-FACTS.md` | machine-extracted numbers (the fact sheet reviewers checked against) |
 | `evidence/ALARM-RAW-DUMP.txt` | every frame value change around the alarm, relative to onset |
