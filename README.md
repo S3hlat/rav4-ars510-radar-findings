@@ -47,6 +47,8 @@ Filed upstream on `ds-sebastian/ars510-radar`:
 | `evidence/ALARM-RAW-DUMP.txt` | every frame value change around the alarm, relative to onset |
 | `evidence/pcs-scan-full.json` | per-segment scan output for all 627 segments |
 | `scanners/` | the rlog scanners (`scan_pcs.py`, `deepdive_alarm.py`, `dump2.py`) |
+| `data/replay-shards/` | raw per-segment replay output (8 shards, 627 segments) + the aggregate `replay_summary.json` |
+| `scanners/replay_ars510.py` | the #3860 replay script (paths genericised for publication) |
 
 ## Reproducing
 

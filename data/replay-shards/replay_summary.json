@@ -1,0 +1,23 @@
+{
+ "totals": {
+  "moving_s": 31767.689565269822,
+  "engaged_s": 18963.01248281617,
+  "reports": 607071,
+  "points": 203804,
+  "clears": 402820,
+  "mismatch_drops": 0,
+  "can_error": 447,
+  "fault_reports": 0,
+  "track_switches": 845,
+  "new_tracks": 0,
+  "drel_max": 26897.325000000015,
+  "cycle_dt_median_ms": 37643.449999999975,
+  "reports_engaged": 316719,
+  "reports_engaged20": 295257,
+  "points_engaged": 75151,
+  "points_engaged20": 60776
+ },
+ "distinct_ids": 32,
+ "drel_max": 155.8,
+ "fault_segments": []
+}
