@@ -56,6 +56,21 @@ Needs the archived rlogs (not published here — they contain GPS and full CAN),
 `zstandard`, and the cereal schemas from the device that produced the logs. Note pycapnp 2.3 has no
 `StreamReader`; decode via `log.Event.read_multiple()` on a real file after zstd-decompressing.
 
+## Reference archive
+
+Upstream research (the repos this work cross-references):
+
+- [`ds-sebastian/ars510-radar`](https://github.com/ds-sebastian/ars510-radar) — the ARS510 decoding notes (docs/) and data this corpus was measured against; our filed items: [#273](https://github.com/ds-sebastian/ars510-radar/issues/273) (+ [correction comment](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8022370745)), [#274](https://github.com/ds-sebastian/ars510-radar/issues/274), [#275](https://github.com/ds-sebastian/ars510-radar/issues/275)
+- [`ds-sebastian/toyota-rav4-openpilot-research`](https://github.com/ds-sebastian/toyota-rav4-openpilot-research) — the sibling RAV4 research repo
+- [`kaikozlov/toyota-diagnostics`](https://github.com/kaikozlov/toyota-diagnostics) — the Techstream/DID catalog source
+
+Upstream implementation:
+
+- [`commaai/opendbc`](https://github.com/commaai/opendbc) — the radar-ACC PR: [#3860](https://github.com/commaai/opendbc/pull/3860) (ARS510 ACC-target radar feed; our independent replay: `reports/REPLAY-3860-REPORT.md`)
+- [`ds-sebastian/opendbc`](https://github.com/ds-sebastian/opendbc) — the PR's head fork, branch `ars510-acc`
+- [`sunnypilot/opendbc`](https://github.com/sunnypilot/opendbc) — [#563](https://github.com/sunnypilot/opendbc/pull/563), the port under test in this car (test report held, not posted)
+- [`commaai/openpilot`](https://github.com/commaai/openpilot) — contributing docs and the radard/planner referenced by the replays
+
 ## Notes
 
 - Every number here was measured from raw logs, not read off a UI. Several were corrected after independent
