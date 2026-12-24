@@ -1,8 +1,7 @@
 # Correction comment for ars510-radar#273
 
-**Status: DRAFT — not posted.** Filed against https://github.com/ds-sebastian/ars510-radar/issues/273,
-which already lists the route families. This updates three figures that the original understated, and adds
-one event found afterwards.
+**Filed:** posted as a comment on [ars510-radar#273](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8022370745).
+It updates three figures the original understated and adds one event found afterwards.
 
 Writes to this repo work (unlike the sunnypilot org). Owner to approve.
 

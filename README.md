@@ -6,9 +6,11 @@ Working notes, measurements and drafts produced while cross-referencing
 and [`kaikozlov/toyota-diagnostics`](https://github.com/kaikozlov/toyota-diagnostics) against a
 2025 RAV4 (TSS2, radar firmware `8821F0R03100`, radar CAN filter, sunnypilot + sunnypilot/opendbc#563).
 
-Filed upstream: [ars510-radar#274](https://github.com/ds-sebastian/ars510-radar/issues/274) (Techstream-derived DID names), [#275](https://github.com/ds-sebastian/ars510-radar/issues/275) (the PCS alarm), and a correction comment on
-names for the radar's answering DIDs. Also relevant:
-[#273](https://github.com/ds-sebastian/ars510-radar/issues/273) (log-data offer).
+Filed upstream on `ds-sebastian/ars510-radar`:
+
+- [#274](https://github.com/ds-sebastian/ars510-radar/issues/274) — Techstream-derived names for the radar's answering DIDs
+- [#275](https://github.com/ds-sebastian/ars510-radar/issues/275) — the tenth recorded PCS alarm
+- [a correction comment on #273](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8022370745) — fixes the understated highway hours in the original log-data offer
 
 ## Headline results
 
@@ -32,10 +34,10 @@ names for the radar's answering DIDs. Also relevant:
 
 | path | what it is |
 |---|---|
-| `drafts/PCS-ALARM-FINDING-DRAFT.md` | the PCS alarm, written to the upstream research-finding template — **not yet filed** |
-| `drafts/ISSUE-273-CORRECTION-DRAFT.md` | correction to the public data offer (highway hours + alarm) — **not yet filed** |
+| `drafts/PCS-ALARM-FINDING-DRAFT.md` | the PCS alarm finding — **filed as [ars510-radar#275](https://github.com/ds-sebastian/ars510-radar/issues/275)** |
+| `drafts/ISSUE-273-CORRECTION-DRAFT.md` | correction to the public data offer — **posted on [ars510-radar#273](https://github.com/ds-sebastian/ars510-radar/issues/273)** |
 | `drafts/PR563-test-report-DRAFT-v2.md` | revised sunnypilot test report — **held, not posted** |
-| `reports/TOYO-DID-CROSSREF.md` | catalog ↔ measured-DID cross-reference table |
+| `reports/TOYO-DID-CROSSREF.md` | catalog ↔ measured-DID cross-reference — basis for [ars510-radar#274](https://github.com/ds-sebastian/ars510-radar/issues/274) |
 | `reports/0x1018-SCALING-CONFLICT.md` | the scaling conflict and its resolution |
 | `reports/SEB-RADAR-GAPS.md` | 26 open gaps in `ars510-radar`, grouped by what each needs |
 | `reports/SEB-RAV4-RESEARCH-CROSSREF.md` | the sibling RAV4 research repo mapped to this car |
