@@ -60,8 +60,8 @@ Needs the archived rlogs (not published here — they contain GPS and full CAN),
 
 Upstream research (the repos this work cross-references):
 
-- [`ds-sebastian/ars510-radar`](https://github.com/ds-sebastian/ars510-radar) — the ARS510 decoding notes (docs/) and data this corpus was measured against; our filed items: [#273](https://github.com/ds-sebastian/ars510-radar/issues/273) (+ [correction comment](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8022370745)), [#274](https://github.com/ds-sebastian/ars510-radar/issues/274), [#275](https://github.com/ds-sebastian/ars510-radar/issues/275)
-- [`ds-sebastian/toyota-rav4-openpilot-research`](https://github.com/ds-sebastian/toyota-rav4-openpilot-research) — the sibling RAV4 research repo
+- [`ds-sebastian/ars510-radar`](https://github.com/ds-sebastian/ars510-radar) — the ARS510 decoding notes (docs/) and data this corpus was measured against; our filed items: [#273](https://github.com/ds-sebastian/ars510-radar/issues/273) (+ [correction comment](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8022370745), + [held-out designation & transfer offer](https://github.com/ds-sebastian/ars510-radar/issues/273#issuecomment-8040080150)), [#274](https://github.com/ds-sebastian/ars510-radar/issues/274), [#275](https://github.com/ds-sebastian/ars510-radar/issues/275) (+ [scanner-bug correction](https://github.com/ds-sebastian/ars510-radar/issues/275#issuecomment-8041168828)). Our findings were merged into upstream docs by [#276](https://github.com/ds-sebastian/ars510-radar/pull/276) and follow-up [#277](https://github.com/ds-sebastian/ars510-radar/pull/277).
+- [`ds-sebastian/toyota-rav4-openpilot-research`](https://github.com/ds-sebastian/toyota-rav4-openpilot-research) — the sibling RAV4 research repo; [#20](https://github.com/ds-sebastian/toyota-rav4-openpilot-research/pull/20) cites our PCS alarm record (marked `◐ external report` pending raw-rlog review)
 - [`kaikozlov/toyota-diagnostics`](https://github.com/kaikozlov/toyota-diagnostics) — the Techstream/DID catalog source
 
 Upstream implementation:
@@ -70,6 +70,22 @@ Upstream implementation:
 - [`ds-sebastian/opendbc`](https://github.com/ds-sebastian/opendbc) — the PR's head fork, branch `ars510-acc`
 - [`sunnypilot/opendbc`](https://github.com/sunnypilot/opendbc) — [#563](https://github.com/sunnypilot/opendbc/pull/563), the port under test in this car (test report held, not posted)
 - [`commaai/openpilot`](https://github.com/commaai/openpilot) — contributing docs and the radard/planner referenced by the replays
+
+### Pinned commits
+
+Recorded so the exact code this corpus was measured against survives an upstream force-push or branch rename.
+
+| ref | commit | what it pins |
+|---|---|---|
+| `sunnypilot/opendbc` PR #563 head | `328a181a9869e9e0997a65df1706d7769da9fbc1` | the patch actually installed on the comma |
+| sunnypilot `staging` (fork base) | `a71c325` (v2026.003.000) | the host tree the patch was applied to |
+| `commaai/opendbc` PR #3860 head | `dcd0fd01635996c707bf507f7dc5344b9d3cd824` | the `_update_ars510()` decoder we replayed |
+| `ds-sebastian/ars510-radar` `main` | `92ff5d42a202051cc48bfaa4ec2798f923c903c5` | docs state after PRs #276/#277 merged |
+| `ds-sebastian/toyota-rav4-openpilot-research` `main` | `cbc9e222d16c1403993c19a6a52b212ba7c261fa` | sibling research repo at archive time |
+| `kaikozlov/toyota-diagnostics` `main` | `6df0e24d5e696a33d5dd3acd27234ec26e12cb56` | Techstream catalog source |
+
+Car hardware: fwdRadar firmware `8821F0R03100`, `carParams.flags = 0x5da` (measured from `carParams` in
+the archived rlog, not asserted), `carFingerprint = TOYOTA_RAV4_TSS2_2023`.
 
 ## Notes
 
