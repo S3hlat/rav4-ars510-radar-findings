@@ -20,7 +20,9 @@ Filed upstream on `ds-sebastian/ars510-radar`:
    maintainer's documented signature and all three payloads are byte-identical to his alarm-stage values.
    **Warning stage only** — no brake force, no `PBATRGR` assist trigger (clear in 0 of 11 frames).
 2. **The archive was under-counted ~3×.** Sampled estimates gave 7.2 moving h / 1.8 h above 20 m/s; direct
-   full-corpus measurement gives **8.33 moving h / 5.69 h above 20 m/s**. Per-family sampling was biased
+   measurement of the **pre-patch backlog (580 segments)** gives **8.33 moving h / 5.69 h above 20 m/s**, and
+   the **whole 627-segment archive** gives **8.83 moving h / 5.69 h above 20 m/s** (the three patched drives
+   were all low-speed, so they add moving time but no high-speed time). Per-family sampling was biased
    because route families range from 1 to 129 segments.
 3. **Eight of the radar's anonymous DIDs have Techstream names**, agreeing with the maintainer's behavioural
    readings; `0x1035` (Ambient Temperature) is newly named, and `0x2093` ("Front Radar Sensor Function
@@ -78,7 +80,7 @@ Recorded so the exact code this corpus was measured against survives an upstream
 | ref | commit | what it pins |
 |---|---|---|
 | `sunnypilot/opendbc` PR #563 head | `328a181a9869e9e0997a65df1706d7769da9fbc1` | the patch actually installed on the comma |
-| sunnypilot `staging` (fork base) | `a71c325` (v2026.003.000) | the host tree the patch was applied to |
+| sunnypilot/sunnypilot `staging` (host fork) | `a71c3256c` — commit message "sunnypilot v2026.003.000" | the openpilot fork the patch was applied into (not `sunnypilot/opendbc`) |
 | `commaai/opendbc` PR #3860 head | `dcd0fd01635996c707bf507f7dc5344b9d3cd824` | the `_update_ars510()` decoder we replayed |
 | `ds-sebastian/ars510-radar` `main` | `92ff5d42a202051cc48bfaa4ec2798f923c903c5` | docs state after PRs #276/#277 merged |
 | `ds-sebastian/toyota-rav4-openpilot-research` `main` | `cbc9e222d16c1403993c19a6a52b212ba7c261fa` | sibling research repo at archive time |
